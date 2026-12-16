@@ -21,6 +21,7 @@ MS Operations Research, Columbia University. Quantitative finance projects, grou
 | Project | What it is |
 |---|---|
 | [slv-pricer](https://github.com/sethnandan/slv-pricer) | Stochastic local volatility pricer (Heston + Dupire, particle-calibrated leverage function) for worst-of autocallables and fixed coupon notes, with an interactive page |
+| [llm-option-valuation-knowledge-gaps](https://github.com/sethnandan/llm-option-valuation-knowledge-gaps) | AAAI 2027 FinFM workshop paper: what a reference document must contain to fix LLM errors on 65 option-valuation questions (formulas for weaker models, trading-desk conventions for stronger ones) |
 | [structured-hybrid-note-pricer](https://github.com/sethnandan/structured-hybrid-note-pricer) | Monte Carlo pricer for a quanto SX5E put with a USD SOFR range knock-out, using an LMM for rates calibrated to live market data |
 
 ## Other
@@ -28,3 +29,4 @@ MS Operations Research, Columbia University. Quantitative finance projects, grou
 | Project | What it is |
 |---|---|
 | [mobile-asthma-care-scheduling](https://github.com/sethnandan/mobile-asthma-care-scheduling) | MILP (Gurobi) that routes mobile asthma-care vans to schools and allocates appointments by severity and time overdue |
+| [synthetic-financial-data-diffusion](https://github.com/sethnandan/synthetic-financial-data-diffusion) | TabSyn latent diffusion for synthetic credit data: full vs batched (consortium-style) training, plus realistic MNAR missingness for imputation benchmarks, with the ECB |
