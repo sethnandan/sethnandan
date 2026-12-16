@@ -7,6 +7,7 @@ MS Operations Research, Columbia University. Quantitative finance projects, grou
 | Project | What it is |
 |---|---|
 | [private-credit-relative-value](https://github.com/sethnandan/private-credit-relative-value) | Reproducible relative-value screening pipeline for 36 first-lien private credit deals across three sectors, built on Bloomberg data with documented estimation rules and a seven-check validator (team project) |
+| [home-credit-default-audit](https://github.com/sethnandan/home-credit-default-audit) | Audit of a LightGBM lending model on Home Credit data: performance at the decision threshold, SHAP drivers and gender fairness metrics (with Suvir Wadhwa) |
 
 ## Equities
 
